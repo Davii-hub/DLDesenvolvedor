@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Davi Lourenço | Full Stack Developer</title>
+  <meta name="description" content="Davi Lourenço, desenvolvedor Full Stack de Mococa-SP. Sites, landing pages, lojas virtuais, web design e aplicativos mobile.">
+  <link rel="icon" type="image/png" href="logodl.png">
+
+  <!-- Fontes: Plus Jakarta Sans (Títulos e Corpo) e Caveat (Assinaturas Manuscritas) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ÍCONES REUTILIZÁVEIS (sprite SVG) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></symbol>
+    <symbol id="i-design" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  </svg>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand">
+        <img src="logodl.png" alt="Logo Davi Lourenço" class="brand-logo">
+        <span class="brand-name">DL Desenvolvedor</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#sobre" class="nav-link">Sobre mim</a>
+        <a href="#laboratorio" class="nav-link">Laboratório</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="#contato" class="btn btn-primary btn-nav-mobile">Fale Comigo</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contato" class="btn btn-primary btn-nav-desktop">Fale Comigo</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="inicio">
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="section-tag">OLÁ, EU SOU</span>
+        <h1 class="hero-title">Davi <span class="text-blue">Lourenço</span></h1>
+        <h2 class="hero-subtitle">Full Stack <span class="text-blue">Developer</span></h2>
+
+        <p class="hero-lead">
+          Transformo <span class="text-blue">ideias</span> em soluções digitais modernas, funcionais e com design que conecta pessoas e marcas.
+        </p>
+        <p class="hero-highlight text-blue">
+          Criatividade, tecnologia e inovação.
+        </p>
+        <p class="hero-desc">
+          Uno tecnologia, criatividade e design para desenvolver projetos que não apenas funcionam, mas proporcionam experiências marcantes.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contato" class="btn btn-primary btn-glow">
+            Vamos conversar
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a href="#projetos" class="btn btn-outline">
+            Ver projetos
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="logo-showcase">
+          <!-- Coloque sua foto na pasta do site com o nome foto-davi.jpg. Se não existir, a logo aparece no lugar. -->
+          <img src="foto-davi.jpg" alt="Davi Lourenço" onerror="this.onerror=null;this.src='logodl.png';">
+        </div>
+        <p class="handwriting hero-handwriting">
+          Seu projeto em boas mãos <span class="heart">💙</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE DESTAQUES HERO -->
+    <div class="container">
+      <div class="hero-features">
+        <div class="feature-item">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg></div>
+          <div class="feature-text">
+            <strong>Sites</strong>
+            <span>Institucionais, E-commerce e Personalizados</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></div>
+          <div class="feature-text">
+            <strong>Landing Pages</strong>
+            <span>Mais conversão para o seu negócio</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-design"/></svg></div>
+          <div class="feature-text">
+            <strong>Web Design</strong>
+            <span>Design moderno, responsivo e estratégico</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></div>
+          <div class="feature-text">
+            <strong>Apps Mobile</strong>
+            <span>iOS e Android com alta performance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 02: O QUE EU FAÇO (SERVIÇOS) -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 · O QUE EU FAÇO</span>
+        <h2 class="section-title">
+          Soluções digitais pensadas para <span class="text-blue">transformar ideias em realidade.</span>
+        </h2>
+        <p class="section-desc">
+          Cada negócio possui necessidades diferentes. Por isso, desenvolvo soluções personalizadas, considerando objetivos, experiência dos usuários e funcionalidades necessárias.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 01 -->
+        <div class="card service-card">
+          <div class="card-top">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg></div>
+            <span class="card-number">01</span>
+          </div>
+          <h3>Desenvolvimento de Sites</h3>
+          <p>Sites institucionais e profissionais para fortalecer a presença digital da sua marca.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Design moderno e profissional</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Layout responsivo</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Navegação intuitiva</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Otimização de desempenho</li>
+          </ul>
+        </div>
+
+        <!-- Card 02 -->
+        <div class="card service-card">
+          <div class="card-top">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></div>
+            <span class="card-number">02</span>
+          </div>
+          <h3>Landing Pages</h3>
+          <p>Páginas estratégicas para apresentar produtos, serviços e campanhas de forma atrativa.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Estrutura para conversão</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Chamadas para ação</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Integração com WhatsApp</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Foco em mobile</li>
+          </ul>
+        </div>
+
+        <!-- Card 03 -->
+        <div class="card service-card">
+          <div class="card-top">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cart"/></svg></div>
+            <span class="card-number">03</span>
+          </div>
+          <h3>Lojas Virtuais</h3>
+          <p>Plataformas de e-commerce para vender seus produtos pela internet.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Catálogo e categorias</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Carrinho de compras</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Controle de pedidos</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Painel administrativo</li>
+          </ul>
+        </div>
+
+        <!-- Card 04 -->
+        <div class="card service-card">
+          <div class="card-top">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-design"/></svg></div>
+            <span class="card-number">04</span>
+          </div>
+          <h3>Web Design e UI/UX</h3>
+          <p>Interfaces que unem estética, organização e facilidade de uso.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Prototipação de telas</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Hierarquia visual</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Design responsivo</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Identidade visual aplicada</li>
+          </ul>
+        </div>
+
+        <!-- Card 05 -->
+        <div class="card service-card">
+          <div class="card-top">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></div>
+            <span class="card-number">05</span>
+          </div>
+          <h3>Aplicativos Mobile</h3>
+          <p>Soluções mobile que aproximam empresas, serviços e usuários.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Android e iOS</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Autenticação de usuários</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Bancos de dados</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Serviços externos</li>
+          </ul>
+        </div>
+
+        <!-- Card 06 -->
+        <div class="card service-card">
+          <div class="card-top">
+            <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-server"/></svg></div>
+            <span class="card-number">06</span>
+          </div>
+          <h3>Sistemas Web</h3>
+          <p>Sistemas para automatizar processos e organizar informações.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Painéis administrativos</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Controle de estoque</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Gestão de usuários</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Sistemas de cadastro</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 03: MEU PORTFÓLIO (PROJETOS) -->
+  <section class="section" id="projetos">
+    <div class="container">
+      <div class="section-header section-header-row">
+        <div class="section-header-text">
+          <span class="section-tag">03 · PORTFÓLIO</span>
+          <h2 class="section-title">
+            Meu <span class="text-blue">Portfólio</span>
+          </h2>
+          <p class="section-desc">
+            Alguns projetos que já transformei em realidade.
+          </p>
+        </div>
+        <a href="https://github.com/Davii-hub" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-outline-blue">
+          Ver todos os projetos
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Projeto 1 -->
+        <article class="card project-card">
+          <div class="project-media">
+            <div class="project-fallback"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg></div>
+            <!-- Opcional: coloque a imagem projeto-site.png na pasta do site -->
+            <img src="projeto-site.png" alt="Prévia do projeto Site Institucional" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-body">
+            <h3>Site Institucional</h3>
+            <p>Presença online profissional para sua marca.</p>
+            <div class="tag-list">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">PHP</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 2 -->
+        <article class="card project-card">
+          <div class="project-media">
+            <div class="project-fallback"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></div>
+            <img src="projeto-landing.png" alt="Prévia do projeto Landing Page" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-body">
+            <h3>Landing Page</h3>
+            <p>Páginas estratégicas para mais conversão.</p>
+            <div class="tag-list">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 3 -->
+        <article class="card project-card">
+          <div class="project-media">
+            <div class="project-fallback"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cart"/></svg></div>
+            <img src="projeto-loja.png" alt="Prévia do projeto Loja Virtual" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-body">
+            <h3>Loja Virtual</h3>
+            <p>E-commerce completo e seguro.</p>
+            <div class="tag-list">
+              <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 4 -->
+        <article class="card project-card">
+          <div class="project-media">
+            <div class="project-fallback"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></div>
+            <img src="projeto-app.png" alt="Prévia do projeto Aplicativo Mobile" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="project-body">
+            <h3>Aplicativo Mobile</h3>
+            <p>Apps que conectam pessoas e facilitam o dia a dia.</p>
+            <div class="tag-list">
+              <span class="tag">React Native</span><span class="tag">Java</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 04: COMPETÊNCIAS / HABILIDADES -->
+  <section class="section" id="habilidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 · COMPETÊNCIAS</span>
+        <h2 class="section-title">
+          Tecnologia, criatividade e <span class="text-blue">foco em resultados.</span>
+        </h2>
+        <p class="section-desc">
+          Atuo tanto na construção das interfaces quanto na lógica e estrutura que fazem uma aplicação funcionar.
+        </p>
+      </div>
+
+      <div class="skills-layout">
+        <!-- Coluna Esquerda: Barras de Progresso -->
+        <div class="card skills-bars-card">
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>HTML</span><span class="text-blue">95%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="95%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>CSS</span><span class="text-blue">90%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="90%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>JavaScript</span><span class="text-blue">85%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="85%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>PHP</span><span class="text-blue">80%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="80%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>React</span><span class="text-blue">80%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="80%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>Node.js</span><span class="text-blue">75%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="75%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>MySQL</span><span class="text-blue">75%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="75%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info"><span>UI/UX Design</span><span class="text-blue">70%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="70%"></div></div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Stack Cards -->
+        <div class="skills-categories-grid">
+          <div class="card category-card">
+            <h4 class="text-blue">Front-end</h4>
+            <p>HTML5 · CSS3 · JavaScript · React</p>
+          </div>
+          <div class="card category-card">
+            <h4 class="text-blue">Back-end</h4>
+            <p>PHP · Node.js · Express · Python</p>
+          </div>
+          <div class="card category-card">
+            <h4 class="text-blue">Banco de dados</h4>
+            <p>MySQL · PostgreSQL · SQLite</p>
+          </div>
+          <div class="card category-card">
+            <h4 class="text-blue">Mobile</h4>
+            <p>React Native · Java</p>
+          </div>
+          <div class="card category-card">
+            <h4 class="text-blue">Design</h4>
+            <p>Figma · UI/UX · Web Design</p>
+          </div>
+          <div class="card category-card">
+            <h4 class="text-blue">Ferramentas</h4>
+            <p>Git · GitHub · VS Code · XAMPP · Vite</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Habilidades detalhadas + Tecnologias -->
+      <div class="skills-extra">
+        <div class="card skills-tags-card">
+          <h3 class="panel-title">Minhas Habilidades</h3>
+
+          <div class="tag-group">
+            <h5 class="text-blue">Desenvolvimento</h5>
+            <div class="tag-list">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">React Native</span>
+            </div>
+          </div>
+
+          <div class="tag-group">
+            <h5>Frontend</h5>
+            <div class="tag-list">
+              <span class="tag">HTML5</span><span class="tag">JavaScript</span><span class="tag">Flexbox</span><span class="tag">Grid</span><span class="tag">Responsive</span><span class="tag">DOM</span><span class="tag">Fetch API</span><span class="tag">async/await</span><span class="tag">Hooks</span><span class="tag">Vue.js</span><span class="tag">Angular</span><span class="tag">Next.js</span>
+            </div>
+          </div>
+
+          <div class="tag-group">
+            <h5 class="text-blue">Backend, APIs e banco de dados</h5>
+            <div class="tag-list">
+              <span class="tag">SQL/SQLite</span><span class="tag">HTTP</span><span class="tag">Sessões</span><span class="tag">JWT</span><span class="tag">OAuth 2.0</span><span class="tag">OpenID Connect</span><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="tag-group">
+            <h5 class="text-blue">Testes, segurança e acessibilidade</h5>
+            <div class="tag-list">
+              <span class="tag">Vitest</span><span class="tag">Playwright</span><span class="tag">E2E</span><span class="tag">HTTPS</span><span class="tag">CORS</span><span class="tag">XSS</span><span class="tag">CSRF</span><span class="tag">SQL Injection</span><span class="tag">OWASP Top 10</span><span class="tag">WCAG</span><span class="tag">ARIA</span>
+            </div>
+          </div>
+
+          <div class="tag-group">
+            <h5 class="text-blue">Design, infraestrutura e ferramentas</h5>
+            <div class="tag-list">
+              <span class="tag">Web Design</span><span class="tag">UI/UX</span><span class="tag">Page Speed</span><span class="tag">Linux</span><span class="tag">DNS</span><span class="tag">TCP/IP</span><span class="tag">Big O</span><span class="tag">Estruturas de dados</span><span class="tag">Inteligência Artificial</span><span class="tag">Lovable</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card tech-card">
+          <h3 class="panel-title">Tecnologias que utilizo</h3>
+          <div class="tech-grid">
+            <div class="tech-item"><span class="tech-icon" style="--c:#e34f26">H5</span><span>HTML</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#1572b6">C3</span><span>CSS</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#f7df1e;--fg:#111">JS</span><span>JavaScript</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#61dafb;--fg:#0b1a2b">Re</span><span>React</span></div>
+
+            <div class="tech-item"><span class="tech-icon" style="--c:#3c873a">No</span><span>Node.js</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#777bb4">php</span><span>PHP</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#00758f">My</span><span>MySQL</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#336791">Pg</span><span>PostgreSQL</span></div>
+
+            <div class="tech-item"><span class="tech-icon" style="--c:#f05032">Git</span><span>Git</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#24292e">GH</span><span>GitHub</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#007acc">VS</span><span>VS Code</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#fb7a24">X</span><span>XAMPP</span></div>
+
+            <div class="tech-item"><span class="tech-icon" style="--c:#42b883">Vu</span><span>Vue</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#cb3837">npm</span><span>npm</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#646cff">Vi</span><span>Vite</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#2ead33">Pw</span><span>Playwright</span></div>
+
+            <div class="tech-item"><span class="tech-icon" style="--c:#4b32c3">ES</span><span>ESLint</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#f7b93e;--fg:#111">Pr</span><span>Prettier</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#3776ab">Py</span><span>Python</span></div>
+            <div class="tech-item"><span class="tech-icon" style="--c:#ff2d20">La</span><span>Laravel</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 05: ALÉM DO CÓDIGO (SOBRE MIM) -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 · ALÉM DO CÓDIGO</span>
+        <h2 class="section-title">
+          Prazer, sou <span class="text-blue">Davi Lourenço.</span>
+        </h2>
+      </div>
+
+      <div class="about-text">
+        <p>
+          Sou desenvolvedor Full Stack e tenho paixão por tecnologia, programação e criatividade. Acredito que desenvolver um projeto vai muito além de escrever linhas de código: é compreender necessidades, pensar soluções e construir experiências que façam sentido para quem vai usá-las.
+        </p>
+        <p>
+          Gosto de explorar novas tecnologias e buscar maneiras de tornar cada projeto mais funcional, moderno e bem estruturado.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="card pillar-card">
+          <h4>Criatividade</h4>
+          <p>Soluções originais e inteligentes.</p>
+        </div>
+        <div class="card pillar-card">
+          <h4>Qualidade</h4>
+          <p>Cuidado com detalhes e organização.</p>
+        </div>
+        <div class="card pillar-card">
+          <h4>Funcionalidade</h4>
+          <p>Atender necessidades reais.</p>
+        </div>
+        <div class="card pillar-card">
+          <h4>Responsividade</h4>
+          <p>Boa experiência em qualquer tela.</p>
+        </div>
+        <div class="card pillar-card">
+          <h4>Evolução</h4>
+          <p>Aprender constantemente.</p>
+        </div>
+        <div class="card pillar-card">
+          <h4>Comprometimento</h4>
+          <p>Dedicação em cada projeto.</p>
+        </div>
+      </div>
+
+      <blockquote class="about-quote">
+        “Não desenvolvo apenas sites e aplicativos. Transformo ideias em experiências digitais, utilizando tecnologia com propósito.”
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 06: LABORATÓRIO -->
+  <section class="section" id="laboratorio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 · LABORATÓRIO</span>
+        <h2 class="section-title">
+          Inovação, testes e <span class="text-blue">evolução contínua.</span>
+        </h2>
+        <p class="section-desc">
+          Espaço dedicado à experimentação de novas arquiteturas, micro-interações, performance e protótipos de alta fidelidade.
+        </p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="card lab-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+          </div>
+          <h4>Arquitetura Escalável</h4>
+          <p>Estudos contínuos sobre APIs REST, bancos de dados otimizados e integração em nuvem.</p>
+        </div>
+        <div class="card lab-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <h4>Design Systems & UI</h4>
+          <p>Criação de componentes reutilizáveis com foco em acessibilidade e fluidez visual.</p>
+        </div>
+        <div class="card lab-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h4>Alta Performance</h4>
+          <p>Otimização de carregamento e SEO técnico para máxima velocidade em qualquer dispositivo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 07: CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">07 · CONTATO</span>
+        <h2 class="section-title">
+          Vamos <span class="text-blue">trabalhar juntos?</span>
+        </h2>
+        <p class="section-desc">
+          Tem uma ideia, um projeto ou precisa de um site/aplicativo? Me chama! Será um prazer transformar seu sonho em realidade.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Coluna Esquerda: Contatos -->
+        <div class="contact-links-col">
+          <a href="https://wa.me/5519991501601?text=Ol%C3%A1%20Davi!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" class="card social-card">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg></div>
+              <div>
+                <span class="social-label text-blue">WhatsApp</span>
+                <strong class="social-value">(19) 99150-1601</strong>
+              </div>
+            </div>
+            <svg viewBox="0 0 24 24" class="arrow-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+
+          <a href="mailto:daviplourenco@gmail.com" class="card social-card">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg></div>
+              <div>
+                <span class="social-label text-blue">E-mail</span>
+                <strong class="social-value">daviplourenco@gmail.com</strong>
+              </div>
+            </div>
+            <svg viewBox="0 0 24 24" class="arrow-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+
+          <a href="https://www.instagram.com/dl.desenvolvedor/" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg></div>
+              <div>
+                <span class="social-label text-blue">Instagram</span>
+                <strong class="social-value">@dl.desenvolvedor</strong>
+              </div>
+            </div>
+            <svg viewBox="0 0 24 24" class="arrow-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+
+          <a href="https://github.com/Davii-hub" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg></div>
+              <div>
+                <span class="social-label text-blue">GitHub</span>
+                <strong class="social-value">Davii-hub</strong>
+              </div>
+            </div>
+            <svg viewBox="0 0 24 24" class="arrow-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/davi-lourenço-b53419282" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg></div>
+              <div>
+                <span class="social-label text-blue">LinkedIn</span>
+                <strong class="social-value">Davi Lourenço</strong>
+              </div>
+            </div>
+            <svg viewBox="0 0 24 24" class="arrow-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+
+          <div class="card social-card social-card-static">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg></div>
+              <div>
+                <span class="social-label text-blue">Localização</span>
+                <strong class="social-value">Mococa - SP</strong>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://dldesenvolvedor.dlsitesandplatforms.workers.dev" target="_blank" rel="noopener noreferrer" class="card social-card">
+            <div class="social-card-left">
+              <div class="card-icon social-svg-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg></div>
+              <div>
+                <span class="social-label text-blue">Portfólio</span>
+                <strong class="social-value">dldesenvolvedor.dlsitesandplatforms.workers.dev</strong>
+              </div>
+            </div>
+            <svg viewBox="0 0 24 24" class="arrow-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+
+          <p class="handwriting contact-handwriting">
+            Não precisa ter tudo planejado. Traga sua ideia e vamos descobrir juntos! <span class="heart">💙</span>
+          </p>
+        </div>
+
+        <!-- Coluna Direita: Formulário Direto para WhatsApp -->
+        <div class="card contact-form-card">
+          <form id="whatsapp-form">
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="whatsapp">WhatsApp</label>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="(19) 99999-9999" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="tipo">Tipo de projeto</label>
+              <div class="select-wrapper">
+                <select id="tipo" name="tipo">
+                  <option value="Site">Site</option>
+                  <option value="Landing Page">Landing Page</option>
+                  <option value="Loja Virtual">Loja Virtual</option>
+                  <option value="Web Design e UI/UX">Web Design e UI/UX</option>
+                  <option value="Aplicativo Mobile">Aplicativo Mobile</option>
+                  <option value="Sistema Web">Sistema Web</option>
+                  <option value="Outro">Outro</option>
+                </select>
+                <svg viewBox="0 0 24 24" class="select-arrow" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="descricao">Descrição da ideia</label>
+              <textarea id="descricao" name="descricao" rows="4" placeholder="Conte um pouco sobre o que você precisa..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-glow">
+              Fale Comigo
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-gradient-bg"></div>
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <img src="logodl.png" alt="Logo DL" class="footer-logo">
+        <h3>DL — Davi Lourenço</h3>
+        <span class="footer-role">Full Stack Developer</span>
+        <p class="footer-tagline">
+          Tecnologia feita com propósito, <span class="text-blue">criatividade e carinho</span> em cada detalhe. 💙
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#habilidades">Habilidades</a>
+        </div>
+        <div class="footer-col">
+          <a href="#sobre">Sobre mim</a>
+          <a href="#laboratorio">Laboratório</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+
+      <div class="footer-social-col">
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/dl.desenvolvedor/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg>
+          </a>
+          <a href="https://github.com/Davii-hub" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/davi-lourenço-b53419282" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg>
+          </a>
+          <a href="https://wa.me/5519991501601" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          </a>
+        </div>
+        <p class="handwriting footer-handwriting">
+          Sonhe. Planeje. Conquiste.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© DL Desenvolvedor. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
